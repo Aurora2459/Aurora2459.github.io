@@ -1,5 +1,10 @@
-# About
-This is the demo site for [Fuwari](https://github.com/saicaca/fuwari).
+# 关于昕辰...
+
+欢迎来到昕辰的世界
+
+待完工...
+
+主页基于 [Fuwari](https://github.com/saicaca/fuwari)，致谢。
 
 ::github{repo="saicaca/fuwari"}
 
