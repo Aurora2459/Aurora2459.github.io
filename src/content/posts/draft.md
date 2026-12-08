@@ -1,9 +1,14 @@
 ---
 title: Draft Example
 published: 2022-07-01
-tags: [Markdown, Blogging, Demo]
+description: ''
+image: ''
 category: Examples
-draft: true
+tags:
+  - Markdown
+  - Blogging
+  - Demo
+draft: false
 ---
 
 # This Article is a Draft
