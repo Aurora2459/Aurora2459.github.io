@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://aurora2459.github.io/sitemap-index.xml
