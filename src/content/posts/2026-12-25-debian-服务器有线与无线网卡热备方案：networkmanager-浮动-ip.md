@@ -8,6 +8,7 @@ tags:
   - 技术
   - AI生成
   - 实机测试
+  - 软件
 draft: false
 ---
 
